@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 08:40:12,http://go.kdsvip.top/ysp/cctv2$订阅源
+2026-12-12 11:03:09,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
@@ -16,8 +16,8 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
 东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
-广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
+广西卫视,https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 内蒙古卫视,http://go.kdsvip.top/ysp/nmgws$订阅源
